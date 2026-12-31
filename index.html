@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Happy New Year 2027</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Happy New Year 2027">
+  <meta property="og:description" content="Selamat tahun baru! Semoga 2027 kamu penuh hal baik, sehat, dan banyak alasan untuk senyum.">
+  <meta property="og:url" content="https://icadaeli.github.io/tahun-baru-2027/">
+  <meta property="og:image" content="https://icadaeli.github.io/tahun-baru-2027/preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Happy New Year 2027">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="countdown.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div id="scene" aria-hidden="true">
+    <canvas id="sky"></canvas>
+    <canvas id="city"></canvas>
+    <canvas id="effects"></canvas>
+  </div>
+  <header>
+    <button id="sound" aria-pressed="false">
+      <svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/>
+        <path id="waves" d="M15.5 8.5q3 3.5 0 7M18 5q6 7 0 14"/>
+        <path id="cross" d="m16 9 6 6m0-6-6 6"/>
+      </svg>
+    </button>
+    <button id="skip"><span></span><svg viewBox="0 0 24 24"><path d="m5 6 6 6-6 6m8-12 6 6-6 6"/></svg></button>
+  </header>
+  <main>
+    <section id="intro">
+      <h1 id="hello"><span></span><em></em></h1>
+      <button id="open">
+        <canvas id="gift" width="960" height="780" aria-hidden="true"></canvas>
+        <span class="primary">
+          <svg viewBox="0 0 24 24"><path d="M10 4Q10 13 2 14Q10 14 10 22Q11 14 18 14Q11 13 10 4ZM18 1Q18 6 14 6Q18 6 18 10Q18 6 22 6Q18 6 18 1Z"/></svg>
+          <span id="openLabel"></span>
+        </span>
+      </button>
+    </section>
+    <div id="word" data-dust="off" aria-live="polite"></div>
+    <section id="clock" hidden>
+      <h2 id="until"></h2>
+      <div id="timer" role="timer">
+        <div><strong></strong><small></small></div>
+        <div><strong></strong><small></small></div>
+        <div><strong></strong><small></small></div>
+        <div><strong></strong><small></small></div>
+      </div>
+    </section>
+    <section id="ending" data-show="false" hidden>
+      <h2 id="title"><span></span> <b></b></h2>
+      <article id="card" hidden>
+        <h3 id="dear"></h3>
+        <p id="message"></p>
+        <footer id="from"></footer>
+      </article>
+      <nav id="actions" hidden>
+        <button id="again"><svg viewBox="0 0 24 24"><path d="M12 2v5m0 10v5M2 12h5m10 0h5M5 5l4 4m6 6 4 4M5 19l4-4m6-6 4-4"/></svg><span></span></button>
+        <button id="share" class="primary"><svg viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg><span></span></button>
+      </nav>
+    </section>
+  </main>
+  <div id="bottom">
+    <span id="hint"></span>
+    <button id="replay" hidden><svg viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1 7M4 4v6h6"/></svg><span></span></button>
+  </div>
+  <div role="status" id="notice" hidden></div>
+</body>
+</html>
