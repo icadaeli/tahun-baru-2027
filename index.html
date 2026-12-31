@@ -3,27 +3,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#050912">
+  <meta name="theme-color" content="#030926">
   <title>Happy New Year 2027</title>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Happy New Year 2027">
-  <meta property="og:description" content="A note from Ica, written in light.">
+  <meta property="og:description" content="A New Year’s note from Ica.">
   <meta property="og:url" content="https://icadaeli.github.io/tahun-baru-2027/">
-  <meta property="og:image" content="https://icadaeli.github.io/tahun-baru-2027/midnight.jpg">
+  <meta property="og:image" content="https://icadaeli.github.io/tahun-baru-2027/blue-hour.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Happy New Year 2027">
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="style.css?v=shore">
+  <link rel="stylesheet" href="style.css?v=blue1">
   <script defer src="countdown.js"></script>
-  <script defer src="app.js?v=shore"></script>
+  <script defer src="app.js?v=blue1"></script>
 </head>
 <body data-scene="intro">
   <div id="scene" aria-hidden="true">
     <canvas id="sky"></canvas>
-    <img id="city" src="tide.webp" alt="">
-    <img id="shore" src="shore.webp" alt="">
     <canvas id="effects"></canvas>
   </div>
   <header>
@@ -37,14 +35,18 @@
     <button id="skip"><span></span><svg viewBox="0 0 24 24"><path d="m5 6 6 6-6 6m8-12 6 6-6 6"/></svg></button>
   </header>
   <main>
+    <section id="print">
+      <h1 id="title"><span></span><span class="sr" id="year"></span></h1>
+      <div id="numerals" aria-hidden="true"></div>
+      <div id="word" aria-live="polite" dir="auto"></div>
+    </section>
     <form id="intro" autocomplete="off">
-      <h1><span id="verify"></span> <i id="you"></i></h1>
       <div id="entry">
         <input id="nick" autocomplete="off" autocapitalize="words" maxlength="42" enterkeyhint="go" spellcheck="false">
         <button id="open" type="submit"><svg viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
       </div>
     </form>
-    <div id="word" aria-live="polite"></div>
+
     <section id="clock" hidden>
       <h2 id="until"></h2>
       <div id="timer" role="timer">
@@ -54,9 +56,9 @@
         <div><strong></strong><small></small></div>
       </div>
     </section>
-    <section id="ending" data-show="false" hidden>
-      <h2 id="title"><span></span> <b></b></h2>
-      <article id="card" hidden>
+    <section id="ending" hidden>
+
+      <article id="card" aria-live="polite" hidden>
         <h3 id="dear"></h3>
         <p id="message"></p>
         <footer id="from"></footer>
@@ -65,7 +67,7 @@
       <nav id="actions" hidden>
         <button id="replay"><svg viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1 7M4 4v6h6"/></svg><span></span></button>
         <button id="again"><svg viewBox="0 0 24 24"><path d="M12 1v5m-8 0 4 3m8 0 4-3M1 13q5-3 9 0m4 0q4-3 9 0M4 19q1-4 5-4m6 0q4 0 5 4M12 14v9m0-13v.3"/></svg><span></span></button>
-        <button id="share" class="primary"><svg viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg><span></span></button>
+        <button id="share"><svg viewBox="0 0 24 24"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2"/></svg><span></span></button>
       </nav>
   </main>
   <button id="back" hidden><span></span></button>
